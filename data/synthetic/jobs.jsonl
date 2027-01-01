@@ -1,0 +1,60 @@
+{"created_at":"2026-07-31T16:48:00","job_id":"JOB-001","preferred_skills":["PyTorch"],"required_skills":["React","Pandas","SQL","Django","NodeJS"],"title":"Data Scientist"}
+{"created_at":"2026-10-06T16:36:00","job_id":"JOB-002","preferred_skills":["Excel"],"required_skills":["machine learning","React"],"title":"Full Stack Developer"}
+{"created_at":"2026-08-31T01:49:00","job_id":"JOB-003","preferred_skills":["Docker","Node.js"],"required_skills":["FastAPI","AWS","PyTorch","Data Analysis","machine learning"],"title":"AI Engineer"}
+{"created_at":"2026-10-08T23:43:00","job_id":"JOB-004","preferred_skills":["Data Analysis","Node.js"],"required_skills":["React","CSS","HTML","PyTorch"],"title":"AI Engineer"}
+{"created_at":"2026-12-24T12:31:00","job_id":"JOB-005","preferred_skills":["TensorFlow"],"required_skills":["Machine Learning","Communication","JavaScript","Git"],"title":"NLP Engineer"}
+{"created_at":"2026-07-11T20:52:00","job_id":"JOB-006","preferred_skills":["Pandas"],"required_skills":["Excel","React","HTML"],"title":"Business Intelligence Analyst"}
+{"created_at":"2026-09-07T16:30:00","job_id":"JOB-007","preferred_skills":["scikit-learn","Pandas","SQL"],"required_skills":["Node.js","NodeJS","TensorFlow","machine learning"],"title":"DevOps Engineer"}
+{"created_at":"2026-12-04T04:18:00","job_id":"JOB-008","preferred_skills":["TensorFlow","Machine Learning"],"required_skills":["Git","scikit-learn","HTML","AWS","python "],"title":"Business Intelligence Analyst"}
+{"created_at":"2026-12-04T11:54:00","job_id":"JOB-009","preferred_skills":["Excel","Docker","Pandas"],"required_skills":["Java","PyTorch","Data Analysis","python "],"title":"Frontend Developer"}
+{"created_at":"2026-09-26T23:31:00","job_id":"JOB-010","preferred_skills":["PyTorch","Node.js","Excel"],"required_skills":["scikit-learn","CSS","Git"],"title":"Business Intelligence Analyst"}
+{"created_at":"2026-09-16T09:53:00","job_id":"JOB-011","preferred_skills":["FastAPI"],"required_skills":["Django","Python","Pandas"],"title":"NLP Engineer"}
+{"created_at":"2026-08-30T00:30:00","job_id":"JOB-012","preferred_skills":["JavaScript","Data Analysis"],"required_skills":["Django","React","FastAPI"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-12-26T01:19:00","job_id":"JOB-013","preferred_skills":["python ","machine learning"],"required_skills":["CSS","HTML","Excel","FastAPI","SQL"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-11-21T01:25:00","job_id":"JOB-014","preferred_skills":["Data Analysis"],"required_skills":["CSS","Node.js","scikit-learn"],"title":"AI Engineer"}
+{"created_at":"2026-07-27T05:32:00","job_id":"JOB-015","preferred_skills":["Pandas","Python"],"required_skills":["Node.js","Docker","PyTorch","Java","TensorFlow"],"title":"DevOps Engineer"}
+{"created_at":"2026-09-29T01:48:00","job_id":"JOB-016","preferred_skills":["Machine Learning","machine learning","Node.js"],"required_skills":["Docker","Python","HTML","JavaScript","NodeJS"],"title":"Data Scientist"}
+{"created_at":"2026-10-11T16:36:00","job_id":"JOB-017","preferred_skills":["Git","HTML"],"required_skills":["NodeJS","TensorFlow"],"title":"DevOps Engineer"}
+{"created_at":"2026-07-26T17:55:00","job_id":"JOB-018","preferred_skills":["FastAPI"],"required_skills":["Communication","Machine Learning","Django","Excel","Data Analysis"],"title":"Business Intelligence Analyst"}
+{"created_at":"2026-09-26T13:51:00","job_id":"JOB-019","preferred_skills":["machine learning","JavaScript"],"required_skills":["FastAPI","Machine Learning","Node.js"],"title":"Software Engineer"}
+{"created_at":"2026-07-21T18:16:00","job_id":"JOB-020","preferred_skills":["JavaScript","PyTorch"],"required_skills":["AWS","Data Analysis","machine learning","Communication","Docker"],"title":"Business Intelligence Analyst"}
+{"created_at":"2026-10-11T21:21:00","job_id":"JOB-021","preferred_skills":["machine learning","JavaScript"],"required_skills":["Git","Java","Pandas"],"title":"Junior Python Developer"}
+{"created_at":"2026-07-16T20:34:00","job_id":"JOB-022","preferred_skills":["TensorFlow","PyTorch"],"required_skills":["Python","Pandas","machine learning","JavaScript"],"title":"Business Intelligence Analyst"}
+{"created_at":"2026-12-24T04:42:00","job_id":"JOB-023","preferred_skills":["CSS"],"required_skills":["AWS","HTML","Excel","Pandas","Java"],"title":"Junior Python Developer"}
+{"created_at":"2026-08-12T19:53:00","job_id":"JOB-024","preferred_skills":["HTML","Data Analysis"],"required_skills":["Node.js","Git","React","Java"],"title":"DevOps Engineer"}
+{"created_at":"2026-09-09T18:47:00","job_id":"JOB-025","preferred_skills":["Data Analysis","python "],"required_skills":["NodeJS","Git"],"title":"AI Engineer"}
+{"created_at":"2026-12-22T21:44:00","job_id":"JOB-026","preferred_skills":["React"],"required_skills":["CSS","PyTorch"],"title":"Full Stack Developer"}
+{"created_at":"2026-08-02T13:38:00","job_id":"JOB-027","preferred_skills":["Node.js"],"required_skills":["Excel","Machine Learning"],"title":"NLP Engineer"}
+{"created_at":"2026-07-31T18:50:00","job_id":"JOB-028","preferred_skills":["Pandas","HTML","Docker"],"required_skills":["Java","Data Analysis","machine learning","JavaScript","python "],"title":"Full Stack Developer"}
+{"created_at":"2026-12-16T03:05:00","job_id":"JOB-029","preferred_skills":["Machine Learning","machine learning","Pandas"],"required_skills":["React","Communication","NodeJS","scikit-learn"],"title":"Business Intelligence Analyst"}
+{"created_at":"2026-10-28T14:35:00","job_id":"JOB-030","preferred_skills":["Docker"],"required_skills":["HTML","machine learning","Node.js"],"title":"Data Scientist"}
+{"created_at":"2026-12-11T15:10:00","job_id":"JOB-031","preferred_skills":["Excel","AWS","Pandas"],"required_skills":["Communication","PyTorch","NodeJS"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-08-05T11:05:00","job_id":"JOB-032","preferred_skills":["Communication","Docker"],"required_skills":["scikit-learn","CSS","NodeJS","HTML","Django"],"title":"NLP Engineer"}
+{"created_at":"2026-08-16T23:47:00","job_id":"JOB-033","preferred_skills":["HTML","Django","SQL"],"required_skills":["CSS","Excel"],"title":"AI Engineer"}
+{"created_at":"2026-08-06T07:24:00","job_id":"JOB-034","preferred_skills":["Docker","PyTorch"],"required_skills":["Pandas","NodeJS","FastAPI"],"title":"Data Scientist"}
+{"created_at":"2026-11-20T21:31:00","job_id":"JOB-035","preferred_skills":["Python","Java"],"required_skills":["TensorFlow","python ","Machine Learning","PyTorch"],"title":"Junior Python Developer"}
+{"created_at":"2026-12-07T15:37:00","job_id":"JOB-036","preferred_skills":["Django"],"required_skills":["JavaScript","HTML","machine learning","PyTorch","React"],"title":"Frontend Developer"}
+{"created_at":"2026-07-24T02:14:00","job_id":"JOB-037","preferred_skills":["Java","python ","AWS"],"required_skills":["Django","TensorFlow"],"title":"NLP Engineer"}
+{"created_at":"2026-08-31T09:52:00","job_id":"JOB-038","preferred_skills":["machine learning","Python","Node.js"],"required_skills":["AWS","PyTorch","SQL"],"title":"DevOps Engineer"}
+{"created_at":"2026-07-06T01:08:00","job_id":"JOB-039","preferred_skills":["Python"],"required_skills":["scikit-learn","TensorFlow","Excel"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-12-05T01:37:00","job_id":"JOB-040","preferred_skills":["Machine Learning","Java"],"required_skills":["HTML","machine learning","Pandas","SQL","Node.js"],"title":"Frontend Developer"}
+{"created_at":"2026-08-09T11:21:00","job_id":"JOB-041","preferred_skills":["Java","SQL","Communication"],"required_skills":["Docker","machine learning","PyTorch"],"title":"Business Intelligence Analyst"}
+{"created_at":"2026-11-22T22:21:00","job_id":"JOB-042","preferred_skills":["HTML"],"required_skills":["Excel","Django","CSS"],"title":"Business Intelligence Analyst"}
+{"created_at":"2026-10-12T07:45:00","job_id":"JOB-043","preferred_skills":["scikit-learn","Pandas","Git"],"required_skills":["JavaScript","SQL","Machine Learning","machine learning","Communication"],"title":"Frontend Developer"}
+{"created_at":"2026-07-16T02:47:00","job_id":"JOB-044","preferred_skills":["TensorFlow","FastAPI","Python"],"required_skills":["Node.js","Git"],"title":"Software Engineer"}
+{"created_at":"2026-09-24T08:45:00","job_id":"JOB-045","preferred_skills":["python ","Node.js","Git"],"required_skills":["CSS","Docker","React"],"title":"Data Scientist"}
+{"created_at":"2026-09-22T17:34:00","job_id":"JOB-046","preferred_skills":["Django","Java"],"required_skills":["scikit-learn","Python"],"title":"Full Stack Developer"}
+{"created_at":"2026-11-06T10:01:00","job_id":"JOB-047","preferred_skills":["machine learning","python ","FastAPI"],"required_skills":["Pandas","SQL","Python"],"title":"Junior Python Developer"}
+{"created_at":"2026-07-20T18:26:00","job_id":"JOB-048","preferred_skills":["Excel","SQL"],"required_skills":["scikit-learn","React","PyTorch","HTML","AWS"],"title":"DevOps Engineer"}
+{"created_at":"2026-11-09T07:26:00","job_id":"JOB-049","preferred_skills":["Data Analysis"],"required_skills":["NodeJS","SQL","React"],"title":"Full Stack Developer"}
+{"created_at":"2026-10-30T09:01:00","job_id":"JOB-050","preferred_skills":["Pandas","NodeJS","python "],"required_skills":["Communication","PyTorch","TensorFlow","SQL","React"],"title":"AI Engineer"}
+{"created_at":"2026-07-15T12:49:00","job_id":"JOB-051","preferred_skills":["python ","React","CSS"],"required_skills":["Excel","Data Analysis"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-10-03T19:27:00","job_id":"JOB-052","preferred_skills":["Python","JavaScript","scikit-learn"],"required_skills":["HTML","machine learning"],"title":"NLP Engineer"}
+{"created_at":"2026-10-06T22:43:00","job_id":"JOB-053","preferred_skills":["Machine Learning","Python"],"required_skills":["Java","Django","machine learning","CSS"],"title":"Software Engineer"}
+{"created_at":"2026-09-05T19:37:00","job_id":"JOB-054","preferred_skills":["TensorFlow","SQL","scikit-learn"],"required_skills":["NodeJS","HTML"],"title":"Junior Python Developer"}
+{"created_at":"2026-12-31T10:06:00","job_id":"JOB-055","preferred_skills":["machine learning","FastAPI","TensorFlow"],"required_skills":["Communication","Java","Django","NodeJS","Machine Learning"],"title":"Junior Python Developer"}
+{"created_at":"2026-12-21T18:09:00","job_id":"JOB-056","preferred_skills":["Java","JavaScript"],"required_skills":["python ","Pandas","Django"],"title":"NLP Engineer"}
+{"created_at":"2026-09-27T08:28:00","job_id":"JOB-057","preferred_skills":["HTML"],"required_skills":["Node.js","FastAPI","AWS","CSS","NodeJS"],"title":"Business Intelligence Analyst"}
+{"created_at":"2026-09-03T02:11:00","job_id":"JOB-058","preferred_skills":["python ","Excel","SQL"],"required_skills":["Java","Node.js"],"title":"Frontend Developer"}
+{"created_at":"2026-08-09T02:13:00","job_id":"JOB-059","preferred_skills":["NodeJS","Django"],"required_skills":["SQL","Git","Excel","Python"],"title":"DevOps Engineer"}
+{"created_at":"2026-10-30T08:00:00","job_id":"JOB-060","preferred_skills":["JavaScript","PyTorch"],"required_skills":["Excel","Django","Communication"],"title":"AI Engineer"}
